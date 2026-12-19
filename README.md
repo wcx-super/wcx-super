@@ -28,14 +28,6 @@
   <a href="https://github.com/wcx-super/vaultline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wcx-super&repo=vaultline&theme=tokyonight&hide_border=true" /></a>
 </p>
 
-#### 🛡️ vaultline: concurrent backup engine with ransomware detection (Go)
-<p align="center">
-  <a href="https://github.com/wcx-super/vaultline"><img width="85%" src="https://raw.githubusercontent.com/wcx-super/vaultline/main/docs/demo.gif" alt="vaultline demo: back up, detect a ransomware attack, restore the last clean snapshot" /></a>
-</p>
-<p align="center">
-  <sub>1.5 GB/s concurrent backup (5.7× with 16 workers) · 2 ms incremental backups · catches 11/13 ransomware attack scenarios and restores the last clean snapshot</sub>
-</p>
-
 ### 🏆 Trophies
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=wcx-super&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />

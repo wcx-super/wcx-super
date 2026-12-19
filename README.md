@@ -28,18 +28,10 @@
   <a href="https://github.com/wcx-super/vaultline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wcx-super&repo=vaultline&theme=tokyonight&hide_border=true" /></a>
 </p>
 
-### 🏆 Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wcx-super&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
 ### 📊 Stats
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=wcx-super&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
   <img height="165" src="https://streak-stats.demolab.com?user=wcx-super&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wcx-super&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ### 🧊 3D Contributions

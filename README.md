@@ -16,13 +16,24 @@
 
 ### ⚡ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,js,fastapi,nodejs,postgres,docker,githubactions,opencv,linux,git&theme=dark&perline=12" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,go,js,fastapi,nodejs,postgres,docker,githubactions,opencv,linux,git&theme=dark&perline=13" />
 </p>
 
 ### 🚀 Featured Projects
 <p align="center">
   <a href="https://github.com/wcx-super/DealHunt"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wcx-super&repo=DealHunt&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/wcx-super/RAG-based-Enterprise-Knowledge-Base-Q-A-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wcx-super&repo=RAG-based-Enterprise-Knowledge-Base-Q-A-Assistant&theme=tokyonight&hide_border=true" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/wcx-super/vaultline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wcx-super&repo=vaultline&theme=tokyonight&hide_border=true" /></a>
+</p>
+
+#### 🛡️ vaultline: concurrent backup engine with ransomware detection (Go)
+<p align="center">
+  <a href="https://github.com/wcx-super/vaultline"><img width="85%" src="https://raw.githubusercontent.com/wcx-super/vaultline/main/docs/demo.gif" alt="vaultline demo: back up, detect a ransomware attack, restore the last clean snapshot" /></a>
+</p>
+<p align="center">
+  <sub>1.5 GB/s concurrent backup (5.7× with 16 workers) · 2 ms incremental backups · catches 11/13 ransomware attack scenarios and restores the last clean snapshot</sub>
 </p>
 
 ### 🏆 Trophies
